@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nacho360_club.twa",
+      "sha256_cert_fingerprints": [
+        "65:3B:BF:81:27:5E:2E:52:45:2B:AD:C8:56:25:67:7C:CC:08:61:20:3C:19:1A:88:F9:F4:D0:12:EA:E1:82:B5"
+      ]
+    }
+  }
+]
